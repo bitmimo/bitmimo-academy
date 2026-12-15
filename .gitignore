@@ -1,0 +1,19 @@
+# Java
+api/target/
+*.class
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/*.tsbuildinfo
+
+# Env and editors
+.env
+.env.local
+.env*.local
+.idea/
+.vscode/
+*.iml
+.DS_Store
