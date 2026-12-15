@@ -1,0 +1,614 @@
+{
+  "courses": [
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "mono": "JS",
+      "usage": "66%",
+      "description": "The core language for interactive web development.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "What JavaScript is",
+          "body": "JavaScript runs in every web browser and turns static pages into interactive ones: menus, forms, games. With Node.js it also runs on servers.",
+          "code": "console.log(\"Hello, bitMimo!\");",
+          "question": "Where can JavaScript run?",
+          "options": [
+            "Only on servers",
+            "In web browsers, and on servers with Node.js",
+            "Only inside databases"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 1,
+          "title": "Variables with let and const",
+          "body": "A variable is a named box for a value. Use const for values you will not reassign, and let for values that will change.",
+          "code": "const name = \"Mimo\";\nlet score = 0;\nscore = score + 10;",
+          "question": "Which keyword declares a variable you plan to reassign?",
+          "options": [
+            "const",
+            "let",
+            "static"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 2,
+          "title": "Functions",
+          "body": "A function groups steps under one name. It takes inputs (parameters) and can hand back a result with return.",
+          "code": "function add(a, b) {\n  return a + b;\n}\nadd(2, 3); // 5",
+          "question": "What does add(2, 3) return?",
+          "options": [
+            "23",
+            "5",
+            "undefined"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "htmlcss",
+      "name": "HTML/CSS",
+      "mono": "</>",
+      "usage": "61.9%",
+      "description": "Essential markup and styling languages for the web.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "HTML gives a page structure",
+          "body": "HTML marks up content with tags: headings, paragraphs, links and images. The browser reads the tags to build the page.",
+          "code": "<h1>Hello</h1>\n<p>My first page.</p>",
+          "question": "Which tag makes the largest heading?",
+          "options": [
+            "<h1>",
+            "<h6>",
+            "<p>"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 1,
+          "title": "CSS adds style",
+          "body": "A CSS rule has a selector (what to style) and declarations (how to style it), each a property and a value.",
+          "code": "p {\n  color: purple;\n  font-size: 16px;\n}",
+          "question": "In p { color: purple; }, what is p?",
+          "options": [
+            "The selector",
+            "The property",
+            "The value"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 2,
+          "title": "The box model",
+          "body": "Every element is a box: content in the middle, then padding, then a border, then margin on the outside.",
+          "code": ".card {\n  padding: 12px;\n  border: 2px solid gray;\n  margin: 8px;\n}",
+          "question": "Which layer sits outside the border?",
+          "options": [
+            "Padding",
+            "Margin",
+            "Content"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "sql",
+      "name": "SQL",
+      "mono": "SQL",
+      "usage": "58.6%",
+      "description": "The standard language for querying and managing relational databases.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Tables and SELECT",
+          "body": "A relational database stores data in tables of rows and columns. SELECT reads data out of a table.",
+          "code": "SELECT name, email\nFROM users;",
+          "question": "Which keyword chooses the columns to return?",
+          "options": [
+            "SELECT",
+            "FROM",
+            "TABLE"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 1,
+          "title": "Filtering with WHERE",
+          "body": "WHERE keeps only the rows that match a condition, so you get exactly the records you asked for.",
+          "code": "SELECT *\nFROM users\nWHERE country = 'US';",
+          "question": "Which clause keeps only matching rows?",
+          "options": [
+            "ORDER BY",
+            "WHERE",
+            "FROM"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 2,
+          "title": "Sorting with ORDER BY",
+          "body": "ORDER BY sorts the results. Add DESC to sort from highest to lowest.",
+          "code": "SELECT name, score\nFROM players\nORDER BY score DESC;",
+          "question": "What does DESC do?",
+          "options": [
+            "Sorts highest first",
+            "Removes duplicate rows",
+            "Deletes the table"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "mono": "PY",
+      "usage": "57.9%",
+      "description": "The go-to language for AI, machine learning, data science, and backend scripting.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Your first line of Python",
+          "body": "Python is known for reading almost like English. The print function shows text on the screen.",
+          "code": "print(\"Hello, bitMimo!\")",
+          "question": "Which function shows text on the screen?",
+          "options": [
+            "echo()",
+            "print()",
+            "write()"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 1,
+          "title": "Variables and types",
+          "body": "You create a variable just by assigning to it. Python works out the type: text is str, whole numbers are int, decimals are float.",
+          "code": "name = \"Mimo\"\nage = 3\nprice = 4.99",
+          "question": "What type is 4.99?",
+          "options": [
+            "int",
+            "str",
+            "float"
+          ],
+          "answer": 2
+        },
+        {
+          "index": 2,
+          "title": "Indentation is the rule",
+          "body": "Python uses indentation, not curly braces, to show which lines belong inside an if, a loop or a function.",
+          "code": "if age > 2:\n    print(\"Grown-up marmot\")",
+          "question": "How does Python mark the body of an if?",
+          "options": [
+            "Curly braces",
+            "Indentation",
+            "An END keyword"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "bash",
+      "name": "Bash/Shell",
+      "mono": "$_",
+      "usage": "48.7%",
+      "description": "Widely used for command-line automation, server management, and DevOps.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Moving around",
+          "body": "The shell runs commands you type. pwd prints where you are, ls lists files and cd changes directory.",
+          "code": "pwd\nls -l\ncd projects",
+          "question": "Which command shows your current directory?",
+          "options": [
+            "ls",
+            "cd",
+            "pwd"
+          ],
+          "answer": 2
+        },
+        {
+          "index": 1,
+          "title": "Pipes",
+          "body": "The pipe symbol sends one command's output into the next command, so small tools combine into big jobs.",
+          "code": "cat log.txt | grep error",
+          "question": "What does | do?",
+          "options": [
+            "Saves output to a file",
+            "Feeds one command's output into the next",
+            "Runs a command as admin"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 2,
+          "title": "Scripts and variables",
+          "body": "Save commands in a file to make a script. Variables are set without spaces around = and read back with $.",
+          "code": "#!/bin/bash\nname=\"Mimo\"\necho \"Hi, $name\"",
+          "question": "How do you read the variable name?",
+          "options": [
+            "$name",
+            "name()",
+            "@name"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "mono": "TS",
+      "usage": "43.6%",
+      "description": "A typed superset of JavaScript used for large-scale, maintainable web apps.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "JavaScript with types",
+          "body": "TypeScript is JavaScript plus type labels. It compiles down to plain JavaScript that any browser can run.",
+          "code": "let count: number = 0;",
+          "question": "What does TypeScript compile into?",
+          "options": [
+            "Java",
+            "JavaScript",
+            "Machine code"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 1,
+          "title": "Catching mistakes early",
+          "body": "The type checker reports mismatches while you write, before the code ever runs.",
+          "code": "let title: string = \"Hi\";\ntitle = 42; // Error",
+          "question": "When is this mistake caught?",
+          "options": [
+            "Before the code runs",
+            "Only in production",
+            "Never"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 2,
+          "title": "Interfaces",
+          "body": "An interface describes the shape of an object: which properties it has and what type each one is.",
+          "code": "interface User {\n  name: string;\n  age: number;\n}",
+          "question": "What does an interface describe?",
+          "options": [
+            "A loop",
+            "The shape of an object",
+            "A CSS style"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "java",
+      "name": "Java",
+      "mono": "JV",
+      "usage": "29.4%",
+      "description": "A mainstay for enterprise backend systems and Android development.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Classes and main",
+          "body": "Java code lives inside classes. A program starts in a method called main.",
+          "code": "public class Hello {\n  public static void main(String[] args) {\n    System.out.println(\"Hello!\");\n  }\n}",
+          "question": "Which method does Java run first?",
+          "options": [
+            "start",
+            "run",
+            "main"
+          ],
+          "answer": 2
+        },
+        {
+          "index": 1,
+          "title": "Static types",
+          "body": "Every Java variable has a declared type, and the compiler checks it. int holds whole numbers, String holds text.",
+          "code": "int age = 3;\nString name = \"Mimo\";",
+          "question": "Which type holds whole numbers?",
+          "options": [
+            "int",
+            "String",
+            "boolean"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 2,
+          "title": "Objects",
+          "body": "A class is a blueprint; an object is one thing built from it. The new keyword builds an object.",
+          "code": "Marmot m = new Marmot();",
+          "question": "Which keyword creates an object?",
+          "options": [
+            "make",
+            "new",
+            "class"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "csharp",
+      "name": "C#",
+      "mono": "C#",
+      "usage": "27.8%",
+      "description": "Heavily used in Microsoft enterprise ecosystems and game development via Unity.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Hello, C#",
+          "body": "C# is Microsoft's main language for .NET apps, and it is the scripting language of the Unity game engine.",
+          "code": "Console.WriteLine(\"Hello!\");",
+          "question": "Which game engine uses C# for scripting?",
+          "options": [
+            "Unity",
+            "Unreal Engine",
+            "Photoshop"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 1,
+          "title": "Type inference with var",
+          "body": "With var you skip writing the type; the compiler works it out from the value and it stays fixed.",
+          "code": "var score = 10; // int",
+          "question": "With var, who decides the type?",
+          "options": [
+            "The user at runtime",
+            "The compiler, from the value",
+            "Nobody: it is always text"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 2,
+          "title": "Properties",
+          "body": "Properties expose data on a class. get controls reading the value and set controls writing it.",
+          "code": "public string Name { get; set; }",
+          "question": "What do get and set control?",
+          "options": [
+            "Reading and writing a value",
+            "Loops",
+            "Imports"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "cpp",
+      "name": "C++",
+      "mono": "C++",
+      "usage": "23.5%",
+      "description": "Preferred for high-performance computing, game engines, and hardware-level software.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Compiled for speed",
+          "body": "C++ is compiled: turned into machine code before it runs. That is a big part of why it is so fast.",
+          "code": "#include <iostream>\nint main() {\n  std::cout << \"Hello!\";\n}",
+          "question": "What does compiling do?",
+          "options": [
+            "Turns code into machine code before it runs",
+            "Runs code line by line",
+            "Uploads code to a server"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 1,
+          "title": "Pointers",
+          "body": "A pointer stores a memory address. The & operator gives the address of a variable.",
+          "code": "int x = 5;\nint* p = &x;",
+          "question": "What does &x give you?",
+          "options": [
+            "x doubled",
+            "A copy of x",
+            "The address of x"
+          ],
+          "answer": 2
+        },
+        {
+          "index": 2,
+          "title": "Vectors",
+          "body": "std::vector is an array that grows as you add items. push_back adds one to the end.",
+          "code": "std::vector<int> nums = {1, 2, 3};\nnums.push_back(4);",
+          "question": "What does push_back do?",
+          "options": [
+            "Removes the first item",
+            "Adds an item to the end",
+            "Sorts the vector"
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "powershell",
+      "name": "PowerShell",
+      "mono": "PS",
+      "usage": "23.2%",
+      "description": "Used primarily for Windows system administration and task automation.",
+      "lessons": [
+        {
+          "index": 0,
+          "title": "Cmdlets",
+          "body": "PowerShell commands are called cmdlets and are named Verb-Noun, so they are easy to guess.",
+          "code": "Get-Process",
+          "question": "What is the cmdlet naming pattern?",
+          "options": [
+            "noun_verb",
+            "Verb-Noun",
+            "ALL CAPS"
+          ],
+          "answer": 1
+        },
+        {
+          "index": 1,
+          "title": "An object pipeline",
+          "body": "Unlike most shells, PowerShell passes whole objects through the pipeline, not just text.",
+          "code": "Get-Process | Sort-Object CPU",
+          "question": "What travels through the PowerShell pipeline?",
+          "options": [
+            "Objects",
+            "Plain text only",
+            "Files"
+          ],
+          "answer": 0
+        },
+        {
+          "index": 2,
+          "title": "Variables",
+          "body": "Variables start with a dollar sign and can be dropped straight into double-quoted strings.",
+          "code": "$name = \"Mimo\"\nWrite-Output \"Hi, $name\"",
+          "question": "What do PowerShell variables begin with?",
+          "options": [
+            "@",
+            "#",
+            "$"
+          ],
+          "answer": 2
+        }
+      ]
+    }
+  ],
+  "careers": [
+    {
+      "id": "frontend",
+      "title": "Frontend Engineer",
+      "languages": "JavaScript, TypeScript, HTML/CSS",
+      "focus": "These engineers build the visual, interactive parts of websites and web applications that users click and see directly in their browsers.",
+      "courseIds": [
+        "javascript",
+        "typescript",
+        "htmlcss"
+      ],
+      "otherLanguages": null
+    },
+    {
+      "id": "backend",
+      "title": "Backend Engineer",
+      "languages": "Python, Java, C#, Go, JavaScript (Node.js), SQL",
+      "focus": "They design and maintain the server-side logic, APIs, and database architectures that power applications behind the scenes.",
+      "courseIds": [
+        "python",
+        "java",
+        "csharp",
+        "javascript",
+        "sql"
+      ],
+      "otherLanguages": "Go"
+    },
+    {
+      "id": "fullstack",
+      "title": "Full-Stack Engineer",
+      "languages": "TypeScript, JavaScript, Python, SQL, HTML/CSS",
+      "focus": "Combining frontend and backend skills, these engineers can build and deploy a complete software product from the database up to the user interface.",
+      "courseIds": [
+        "typescript",
+        "javascript",
+        "python",
+        "sql",
+        "htmlcss"
+      ],
+      "otherLanguages": null
+    },
+    {
+      "id": "aiml",
+      "title": "AI / Machine Learning Engineer",
+      "languages": "Python, C++, SQL, R",
+      "focus": "They train, optimize, and deploy predictive models, neural networks, and large language models into production software.",
+      "courseIds": [
+        "python",
+        "cpp",
+        "sql"
+      ],
+      "otherLanguages": "R"
+    },
+    {
+      "id": "data",
+      "title": "Data Engineer",
+      "languages": "Python, SQL, Java, Bash/Shell",
+      "focus": "These engineers build reliable data pipelines and warehouses that collect, clean, and structure massive amounts of raw data for analysts and AI models.",
+      "courseIds": [
+        "python",
+        "sql",
+        "java",
+        "bash"
+      ],
+      "otherLanguages": null
+    },
+    {
+      "id": "devops",
+      "title": "DevOps / Site Reliability Engineer (SRE)",
+      "languages": "Bash/Shell, Python, Go, PowerShell",
+      "focus": "They automate software deployment, manage cloud infrastructure, and ensure that high-traffic applications stay fast, secure, and online.",
+      "courseIds": [
+        "bash",
+        "python",
+        "powershell"
+      ],
+      "otherLanguages": "Go"
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile App Engineer",
+      "languages": "Java, TypeScript/JavaScript (React Native), C# (MAUI), along with Swift and Kotlin",
+      "focus": "They specialize in creating responsive, native, or cross-platform applications tailored specifically for iOS and Android devices.",
+      "courseIds": [
+        "java",
+        "typescript",
+        "javascript",
+        "csharp"
+      ],
+      "otherLanguages": "Swift, Kotlin"
+    },
+    {
+      "id": "embedded",
+      "title": "Embedded Systems / Firmware Engineer",
+      "languages": "C, C++, Python, Bash/Shell",
+      "focus": "Operating close to the hardware, these engineers write efficient code that runs on microcontrollers, smart devices, medical equipment, and automotive systems.",
+      "courseIds": [
+        "cpp",
+        "python",
+        "bash"
+      ],
+      "otherLanguages": "C"
+    },
+    {
+      "id": "games",
+      "title": "Game Developer / Graphics Engineer",
+      "languages": "C++, C#, Python (for tooling)",
+      "focus": "They build interactive 2D and 3D worlds, physics engines, and rendering pipelines using platforms like Unreal Engine (C++) and Unity (C#).",
+      "courseIds": [
+        "cpp",
+        "csharp",
+        "python"
+      ],
+      "otherLanguages": null
+    },
+    {
+      "id": "security",
+      "title": "Security Engineer (AppSec / DevSecOps)",
+      "languages": "Python, Bash/Shell, C, C++, PowerShell, JavaScript",
+      "focus": "They audit codebases, automate vulnerability scanning, and build defensive tools to protect software infrastructure from cyberattacks.",
+      "courseIds": [
+        "python",
+        "bash",
+        "cpp",
+        "powershell",
+        "javascript"
+      ],
+      "otherLanguages": "C"
+    }
+  ]
+}

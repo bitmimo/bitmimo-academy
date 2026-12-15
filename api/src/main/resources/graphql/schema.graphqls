@@ -1,0 +1,66 @@
+type Query {
+  "Every course in the catalog, in display order."
+  courses: [Course!]!
+  course(id: ID!): Course
+  "Every career path, in display order."
+  careers: [Career!]!
+  career(id: ID!): Career
+  "Lessons a learner has completed, per course."
+  progress(learnerId: ID!): [CourseProgress!]!
+}
+
+type Mutation {
+  "Checks an answer. A correct answer publishes a lesson-completed event to Kafka."
+  submitAnswer(input: SubmitAnswerInput!): AnswerResult!
+}
+
+type Course {
+  id: ID!
+  name: String!
+  "Short label shown on the course tile, e.g. JS or PY."
+  mono: String!
+  "Share of developers who use the language, as shown in the catalog."
+  usage: String!
+  description: String!
+  lessons: [Lesson!]!
+  "Career paths that include this course."
+  careers: [Career!]!
+}
+
+type Lesson {
+  index: Int!
+  title: String!
+  body: String!
+  code: String!
+  question: String!
+  options: [String!]!
+}
+
+type Career {
+  id: ID!
+  title: String!
+  languages: String!
+  focus: String!
+  courses: [Course!]!
+  "Languages used on this path that are not in the catalog yet."
+  otherLanguages: String
+}
+
+type CourseProgress {
+  courseId: ID!
+  completedLessons: [Int!]!
+  percent: Int!
+}
+
+input SubmitAnswerInput {
+  learnerId: ID!
+  courseId: ID!
+  lessonIndex: Int!
+  choice: Int!
+}
+
+type AnswerResult {
+  correct: Boolean!
+  courseId: ID!
+  lessonIndex: Int!
+}
