@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: bitmimo-academy-api
+  graphql:
+    graphiql:
+      enabled: true
+    cors:
+      allowed-origins: ${WEB_ORIGIN:http://localhost:3000}
+      allowed-methods: GET,POST
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}
+    producer:
+      acks: all
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.apache.kafka.common.serialization.StringSerializer
+    consumer:
+      auto-offset-reset: earliest
+      key-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+      value-deserializer: org.apache.kafka.common.serialization.StringDeserializer
+
+server:
+  port: ${PORT:8080}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+academy:
+  topics:
+    lesson-completed: academy.lesson-completed.v1
+  progress:
+    # A fresh group id on every start makes the projection replay the whole
+    # topic and rebuild progress from Kafka. Swap for a database later.
+    group-id: academy-progress-${random.uuid}
